@@ -1,4 +1,4 @@
-'''text
+[200~```text
 AIFFEL_Quest_LLM
 ├── DL                  # 머신러닝과 딥러닝(Deep Learning) 기초 모듈의 퀘스트
 │   └── DL01
@@ -21,6 +21,6 @@ AIFFEL_Quest_LLM
 │   │   └── README.md
 │   └── LLM03
 │       └── README.md
-└── Python                 # 파이썬 모듈의 퀘스트
+└── Python              # 파이썬 모듈의 퀘스트
     └── README.md
-'''
+```
